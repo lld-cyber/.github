@@ -1,0 +1,10 @@
+# Used by every LLD-Cyber repository that has no issue templates of its own.
+# People with write access can still open a blank issue.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/lld-cyber/.github/security/advisories/new
+    about: Please report security problems privately here, not in a public issue.
+  - name: LLD-Cyber website
+    url: https://lld-cyber.com
+    about: Find out about the product or sign in to your workspace.
