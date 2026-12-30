@@ -1,6 +1,6 @@
 # LLD-Cyber
 
-**Security posture platform for small businesses.** Finds, triages and verifies fixes across code and cloud, with an AI virtual CISO.
+**Security posture platform for small and medium businesses.** Finds, triages and verifies fixes across code and cloud, with an AI virtual CISO.
 
 [Visit lld-cyber.com](https://lld-cyber.com)
 
